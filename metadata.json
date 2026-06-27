@@ -1,0 +1,6 @@
+{
+  "name": "AuraPlayer",
+  "description": "An elegant media player combining Apple Music aesthetics, Netflix video controls, and VLC network streaming.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
